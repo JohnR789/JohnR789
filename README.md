@@ -1,7 +1,28 @@
-Hi, I’m @JohnR789 👋
-👀 I’m interested in full-stack web development, mobile app development, and building user-friendly, dynamic applications.
-🌱 I’m currently learning mobile development with Swift and Kotlin, and diving deeper into AWS IoT and cloud technologies.
-💞️ I’m looking to collaborate on exciting projects in web and mobile development, especially those involving JavaScript, React.js, Python, and cloud platforms.
-📫 How to reach me: Feel free to connect with me on LinkedIn or visit my portfolio at my-portfolio-blush-psi-37.vercel.app.
-😄 Pronouns: He/Him
-⚡ Fun fact: I’m always on the lookout for new coding challenges and enjoy experimenting with new technologies to expand my skill set!
+# John Rollins — Full-Stack Engineer
+
+## About Me
+Accomplished **Full-Stack Developer and Team Lead** experienced in building secure, scalable applications using React, Node.js/TypeScript, Python (Django), and Azure. Skilled at architecting RESTful APIs, implementing JWT/Azure AD authentication, and managing CI/CD pipelines using GitHub Actions. Proven leader with strong database (PostgreSQL, MongoDB, Firebase) and QA (Selenium WebDriver) background.
+
+## Tech Stack
+- **Frontend:** React, Redux, Tailwind CSS  
+- **Backend:** Node.js (TypeScript), Django  
+- **Cloud / DevOps:** Azure, CI/CD (GitHub Actions)  
+- **Databases:** PostgreSQL, MongoDB, Firebase  
+- **Testing & QA:** Selenium WebDriver, unit/integration testing  
+- **Version Control:** Git, GitHub workflows
+
+## Selected Projects
+| Project | Role & Highlights |
+|--------|-------------------|
+| **Treevah** | Lead engineer of file management app; implemented CI/CD, managed team merges |
+| **CoinTrack-Pro** | Built a real-time crypto tracker with WebSockets and CoinMarketCap API |
+| **Wellness Waves** | AI-powered wellness planner with progress tracking, MongoDB/Firebase backend |
+| **Santa’s Sleigh** | Interactive Secret-Santa app with Spotify API, group chat, and countdown features |
+
+## What I’m Looking For
+Seeking **Full-Stack or Software Engineer** roles in dynamic, collaborative environments where I can continue building high-impact features end-to-end and grow in cloud automation and scalable web app development.
+
+## Let’s Connect
+- [Portfolio](https://my-portfolio-blush-psi-37.vercel.app)  
+- [LinkedIn](https://linkedin.com/in/john789)  
+- rollinsj789@gmail.com
